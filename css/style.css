@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    background-color:cornflowerblue;
+}
+
+.navbar-nav  .nav-link.active {
+    color:cornflowerblue;
+}
+main {
+    min-height: 70vh;
+}
+
+.card {
+    border: 2px solid palevioletred
+}
+.card-body {
+    background-color: tan;
+    
+}
+.project-btm {
+    background-color: pink;
+    border: 3px black;
+    color: blue;
+}
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: top;
+    padding: 0cm;
+    background-color:tan;
+}
+.site-footer {
+    padding: 2rem 0;
+}
+.card-img-dog{
+    aspect-ratio: 2/2;
+}
